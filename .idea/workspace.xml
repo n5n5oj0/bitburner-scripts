@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="26918764-74c0-4aa1-af12-ec52c1287b6f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/batchController.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/batcherStatusMessages.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/companyGains.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/copyFilesToAllServers.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/errorlog" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/findMSG.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/findRoute.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gangs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/growBatch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hackBatch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/karma.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/printPlayerServers.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scratch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/servers.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/share.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shareController.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/singHackJoesGuns.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/start.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/stocks.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/weakenBatch.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../vite.config.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;n5n5oj0&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Tanimodori/viteburner-template.git&quot;,
+    &quot;accountId&quot;: &quot;447f0371-fb9d-4a9c-a9a4-f59529a8c8fb&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="32CujiNJC2DeZYn6P0hGFN0eiDp" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;bitburner-scripts&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/build/viteburner-template/src&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-WS-252.25557.126" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="26918764-74c0-4aa1-af12-ec52c1287b6f" name="Changes" comment="" />
+      <created>1756937014112</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756937014112</updated>
+      <workItem from="1756937015724" duration="284450000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

@@ -1,0 +1,71 @@
+TYPE ERROR
+batchController.js@home (PID - 67980)
+
+getServerMaxRam: hostname expected to be a string. Is undefined.
+
+Stack:
+batchController.js:L145@threadsPerScript
+batchController.js:L214@growServer
+batchController.js:L132@async prepServer
+batchController.js:L17@async main
+
+allServers[61]:b-and-a
+value of i in growServer:61
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[62]:blade
+value of i in growServer:62
+getServerMaxRam: returned 64.00GB
+getServerUsedRam: returned 0.00GB
+exec: You do not have root access on blade.
+sleep: Sleeping for 0.010 seconds.
+allServers[63]:nwo
+value of i in growServer:63
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[64]:clarkinc
+value of i in growServer:64
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[65]:powerhouse-fitness
+value of i in growServer:65
+getServerMaxRam: returned 16.00GB
+getServerUsedRam: returned 0.00GB
+exec: You do not have root access on powerhouse-fitness.
+sleep: Sleeping for 0.010 seconds.
+allServers[66]:megacorp
+value of i in growServer:66
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[67]:ecorp
+value of i in growServer:67
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[68]:fulcrumassets
+value of i in growServer:68
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[69]:The-Cave
+value of i in growServer:69
+getServerMaxRam: returned 0.00GB
+getServerUsedRam: returned 0.00GB
+sleep: Sleeping for 0.010 seconds.
+allServers[70]:undefined
+value of i in growServer:70
+getServerMaxRam: hostname expected to be a string. Is undefined.
+Script crashed due to an error: TYPE ERROR
+batchController.js@home (PID - 67980)
+
+getServerMaxRam: hostname expected to be a string. Is undefined.
+
+Stack:
+batchController.js:L145@threadsPerScript
+batchController.js:L214@growServer
+batchController.js:L132@async prepServer
+batchController.js:L17@async main
